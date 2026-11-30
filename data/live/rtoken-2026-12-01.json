@@ -1,0 +1,145 @@
+{
+ "market": "rtoken",
+ "session": "2026-11-30",
+ "reopens": "2026-12-01",
+ "lockedAt": "2026-11-30T23:40:52.909Z",
+ "lockedAtNewYork": "2026-11-30 18:40 ET",
+ "minutesBeforeBell": 889,
+ "namesAsked": 39,
+ "namesAnswered": 37,
+ "calls": [
+  {
+   "symbol": "RBEUSDT",
+   "display": "rBE",
+   "moveAtLock": 0.04670247687257528,
+   "normalDay": 0.09293886564347714,
+   "ratio": 0.502507498334773,
+   "band": "0.5-0.8",
+   "said": 0.2768729641693811,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 307
+  },
+  {
+   "symbol": "RMSTRUSDT",
+   "display": "rMSTR",
+   "moveAtLock": 0.024003213327471764,
+   "normalDay": 0.07745281210692333,
+   "ratio": 0.30990757694291865,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RMRVLUSDT",
+   "display": "rMRVL",
+   "moveAtLock": 0.0188574981004351,
+   "normalDay": 0.07105174404408635,
+   "ratio": 0.26540514035425167,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RWDCUSDT",
+   "display": "rWDC",
+   "moveAtLock": 0.01511029411764711,
+   "normalDay": 0.05980596170759572,
+   "ratio": 0.25265531539354896,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RPANWUSDT",
+   "display": "rPANW",
+   "moveAtLock": -0.013178677196446139,
+   "normalDay": 0.05625747308739029,
+   "ratio": 0.23425647248632012,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RSOXLUSDT",
+   "display": "rSOXL",
+   "moveAtLock": 0.026469839653855923,
+   "normalDay": 0.14060799274196925,
+   "ratio": 0.18825273825244712,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RSMHUSDT",
+   "display": "rSMH",
+   "moveAtLock": 0.007279710598008108,
+   "normalDay": 0.044722291104000084,
+   "ratio": 0.1627758868855668,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RMUUSDT",
+   "display": "rMU",
+   "moveAtLock": 0.01198964001978874,
+   "normalDay": 0.07480668209087694,
+   "ratio": 0.1602749872694987,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RTSMUSDT",
+   "display": "rTSM",
+   "moveAtLock": 0.007253318735459086,
+   "normalDay": 0.051937388257890155,
+   "ratio": 0.13965505349332205,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RSNDKUSDT",
+   "display": "rSNDK",
+   "moveAtLock": 0.008794843049327289,
+   "normalDay": 0.10529300896355437,
+   "ratio": 0.08352732186019582,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RINTCUSDT",
+   "display": "rINTC",
+   "moveAtLock": 0.005019335811891988,
+   "normalDay": 0.06146926990646576,
+   "ratio": 0.08165601803193079,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RMRNAUSDT",
+   "display": "rMRNA",
+   "moveAtLock": -0.005712876577206094,
+   "normalDay": 0.07310405153140809,
+   "ratio": 0.07814719509426424,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  }
+ ],
+ "settled": null
+}
