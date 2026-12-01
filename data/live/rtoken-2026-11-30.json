@@ -8,5 +8,13 @@
  "namesAsked": 39,
  "namesAnswered": 37,
  "calls": [],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-01T05:43:42.217Z",
+  "judged": 0,
+  "unsettleable": 0,
+  "undone": 0,
+  "itSaid": 0,
+  "itHappened": null
+ },
+ "outcomes": []
 }
