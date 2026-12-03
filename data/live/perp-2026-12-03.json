@@ -416,5 +416,273 @@
    "nightsBehindIt": 346
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-03T17:14:16.949Z",
+  "judged": 37,
+  "unsettleable": 0,
+  "undone": 12,
+  "itSaid": 0.2872897286823482,
+  "itHappened": 0.32432432432432434
+ },
+ "outcomes": [
+  {
+   "symbol": "MINIMAXUSDT",
+   "pre": 17.157,
+   "after": 18.12,
+   "kept": 1.3582687847972763,
+   "undone": false
+  },
+  {
+   "symbol": "COINUSDT",
+   "pre": 98.09,
+   "after": 99.72,
+   "kept": 0.8804477097108707,
+   "undone": false
+  },
+  {
+   "symbol": "MSTUUSDT",
+   "pre": 7.5482,
+   "after": 7.5652,
+   "kept": 0.993421761546201,
+   "undone": false
+  },
+  {
+   "symbol": "MSTRUSDT",
+   "pre": 73.3,
+   "after": 73.36,
+   "kept": 0.9951992301354612,
+   "undone": false
+  },
+  {
+   "symbol": "HOODUSDT",
+   "pre": 70.66,
+   "after": 73.62,
+   "kept": 0.5557933703730786,
+   "undone": false
+  },
+  {
+   "symbol": "CRCLUSDT",
+   "pre": 46.59,
+   "after": 47.08,
+   "kept": 0.918499182723266,
+   "undone": false
+  },
+  {
+   "symbol": "PAXGUSDT",
+   "pre": 3739.23,
+   "after": 3749.94,
+   "kept": 1.1141337049301838,
+   "undone": false
+  },
+  {
+   "symbol": "XAUTUSDT",
+   "pre": 3736.82,
+   "after": 3748,
+   "kept": 1.1219624210423809,
+   "undone": false
+  },
+  {
+   "symbol": "BZUSDT",
+   "pre": 93.46,
+   "after": 93.47,
+   "kept": 0.9943029697791064,
+   "undone": false
+  },
+  {
+   "symbol": "CLUSDT",
+   "pre": 85.174,
+   "after": 85.137,
+   "kept": 1.0212605710043048,
+   "undone": false
+  },
+  {
+   "symbol": "OPENAIUSDT",
+   "pre": 1309.5,
+   "after": 1297.03,
+   "kept": 0.6420579778114051,
+   "undone": false
+  },
+  {
+   "symbol": "NVDAUSDT",
+   "pre": 146.55,
+   "after": 149,
+   "kept": 0.5607661331737244,
+   "undone": false
+  },
+  {
+   "symbol": "KORUUSDT",
+   "pre": 8.319,
+   "after": 8.608,
+   "kept": 1.7736582784458208,
+   "undone": false
+  },
+  {
+   "symbol": "TQQQUSDT",
+   "pre": 51.74,
+   "after": 53.1,
+   "kept": 0.2252527304056151,
+   "undone": true
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "pre": 43.16,
+   "after": 42.03,
+   "kept": 0.2580710002516452,
+   "undone": true
+  },
+  {
+   "symbol": "QQQUSDT",
+   "pre": 664.75,
+   "after": 670.61,
+   "kept": 0.2031144220774468,
+   "undone": true
+  },
+  {
+   "symbol": "EWYUSDT",
+   "pre": 151.98,
+   "after": 153.88,
+   "kept": 1.7956519013400771,
+   "undone": false
+  },
+  {
+   "symbol": "CSOPSK2LHKDUSDT",
+   "pre": 18.409,
+   "after": 19.18,
+   "kept": 1.958253028410018,
+   "undone": false
+  },
+  {
+   "symbol": "GOOGLUSDT",
+   "pre": 290.83,
+   "after": 291.33,
+   "kept": 0.897876384836629,
+   "undone": false
+  },
+  {
+   "symbol": "SKHYNIXUSDT",
+   "pre": 1009.93,
+   "after": 1029.79,
+   "kept": 1.901786840828983,
+   "undone": false
+  },
+  {
+   "symbol": "TSLAUSDT",
+   "pre": 420.95,
+   "after": 425.64,
+   "kept": 0.3251319004733939,
+   "undone": true
+  },
+  {
+   "symbol": "SAMSUNGUSDT",
+   "pre": 151.42,
+   "after": 153.68,
+   "kept": 1.9259399206499213,
+   "undone": false
+  },
+  {
+   "symbol": "SKHYUSDT",
+   "pre": 135.83,
+   "after": 138.81,
+   "kept": 2.0890944424148445,
+   "undone": false
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "pre": 42.81,
+   "after": 45.73,
+   "kept": -0.6843453288813786,
+   "undone": true
+  },
+  {
+   "symbol": "INTCUSDT",
+   "pre": 61.05,
+   "after": 62.48,
+   "kept": -0.4607040029720457,
+   "undone": true
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "pre": 44.083,
+   "after": 40.96,
+   "kept": -0.7149045648216854,
+   "undone": true
+  },
+  {
+   "symbol": "ANTUSDT",
+   "pre": 117.1,
+   "after": 121.62,
+   "kept": 2.5800246144572303,
+   "undone": false
+  },
+  {
+   "symbol": "SPCXUSDT",
+   "pre": 138.62,
+   "after": 139.8,
+   "kept": 0.2853619064339953,
+   "undone": true
+  },
+  {
+   "symbol": "DRAMUSDT",
+   "pre": 43.08,
+   "after": 43.93,
+   "kept": 2.7984992531589357,
+   "undone": false
+  },
+  {
+   "symbol": "CBRSUSDT",
+   "pre": 122.21,
+   "after": 123.94,
+   "kept": 0.24622584788122814,
+   "undone": true
+  },
+  {
+   "symbol": "AMDUSDT",
+   "pre": 465.41,
+   "after": 479.74,
+   "kept": -1.5071433208434164,
+   "undone": true
+  },
+  {
+   "symbol": "MUUUSDT",
+   "pre": 13.975,
+   "after": 14.578,
+   "kept": 2.9830322003577914,
+   "undone": false
+  },
+  {
+   "symbol": "MUUSDT",
+   "pre": 739.37,
+   "after": 755.48,
+   "kept": 2.8911801233835206,
+   "undone": false
+  },
+  {
+   "symbol": "NBISUSDT",
+   "pre": 103.03,
+   "after": 110.37,
+   "kept": -2.889322511848211,
+   "undone": true
+  },
+  {
+   "symbol": "MRVLUSDT",
+   "pre": 156.41,
+   "after": 162.23,
+   "kept": -2.283024941081002,
+   "undone": true
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "pre": 2.291,
+   "after": 2.448,
+   "kept": 3.2935117782064527,
+   "undone": false
+  },
+  {
+   "symbol": "SNDKUSDT",
+   "pre": 93.85,
+   "after": 97.26,
+   "kept": 3.438241314527673,
+   "undone": false
+  }
+ ]
 }

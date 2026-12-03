@@ -339,5 +339,224 @@
    "nightsBehindIt": 346
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-03T17:14:01.090Z",
+  "judged": 30,
+  "unsettleable": 0,
+  "undone": 9,
+  "itSaid": 0.37006565242299827,
+  "itHappened": 0.3
+ },
+ "outcomes": [
+  {
+   "symbol": "ZHIPUUSDT",
+   "pre": 43.78,
+   "after": 44.05,
+   "kept": 0.9293427773928373,
+   "undone": false
+  },
+  {
+   "symbol": "LITEUSDT",
+   "pre": 550.63,
+   "after": 574.57,
+   "kept": 0.2736394663910099,
+   "undone": true
+  },
+  {
+   "symbol": "MVLLUSDT",
+   "pre": 8.21,
+   "after": 8.77,
+   "kept": 0.3074729526402542,
+   "undone": true
+  },
+  {
+   "symbol": "BZUSDT",
+   "pre": 95.93,
+   "after": 95.87,
+   "kept": 0.9493701336711847,
+   "undone": false
+  },
+  {
+   "symbol": "CLUSDT",
+   "pre": 87.581,
+   "after": 87.686,
+   "kept": 1.0821686971679578,
+   "undone": false
+  },
+  {
+   "symbol": "MRVLUSDT",
+   "pre": 144.93,
+   "after": 149.53,
+   "kept": 0.22831485635236015,
+   "undone": true
+  },
+  {
+   "symbol": "BEUSDT",
+   "pre": 219.37,
+   "after": 219.89,
+   "kept": 0.9587484819715861,
+   "undone": false
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "pre": 42.7,
+   "after": 41.32,
+   "kept": 1.4554063010914242,
+   "undone": false
+  },
+  {
+   "symbol": "TQQQUSDT",
+   "pre": 52.17,
+   "after": 51.74,
+   "kept": 1.3237691592301517,
+   "undone": false
+  },
+  {
+   "symbol": "INTCUSDT",
+   "pre": 60.95,
+   "after": 59.17,
+   "kept": 2.3034767264121436,
+   "undone": false
+  },
+  {
+   "symbol": "QQQUSDT",
+   "pre": 666.27,
+   "after": 664.32,
+   "kept": 1.3362891143214635,
+   "undone": false
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "pre": 42.77,
+   "after": 43.1,
+   "kept": 1.2796937105447719,
+   "undone": false
+  },
+  {
+   "symbol": "NBISUSDT",
+   "pre": 99.46,
+   "after": 98.78,
+   "kept": 1.1598226796583622,
+   "undone": false
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "pre": 2.069,
+   "after": 1.96,
+   "kept": 1.7385421701304993,
+   "undone": false
+  },
+  {
+   "symbol": "GOOGLUSDT",
+   "pre": 299,
+   "after": 292.41,
+   "kept": 2.872162638445409,
+   "undone": false
+  },
+  {
+   "symbol": "SNDKUSDT",
+   "pre": 89.09,
+   "after": 86.92,
+   "kept": 1.6970423860460169,
+   "undone": false
+  },
+  {
+   "symbol": "XAGUSDT",
+   "pre": 44.38,
+   "after": 44.29,
+   "kept": 0.7342168872137212,
+   "undone": false
+  },
+  {
+   "symbol": "SPCXUSDT",
+   "pre": 135.34,
+   "after": 137.22,
+   "kept": 0.08406605585932492,
+   "undone": true
+  },
+  {
+   "symbol": "SAMSUNGUSDT",
+   "pre": 146.85,
+   "after": 147.21,
+   "kept": 0.8004253252733543,
+   "undone": false
+  },
+  {
+   "symbol": "DRAMUSDT",
+   "pre": 41.85,
+   "after": 42.11,
+   "kept": 0.5994714166757188,
+   "undone": false
+  },
+  {
+   "symbol": "TSLAUSDT",
+   "pre": 420.45,
+   "after": 423.76,
+   "kept": 0.154471685701423,
+   "undone": true
+  },
+  {
+   "symbol": "ANTUSDT",
+   "pre": 106.95,
+   "after": 110.19,
+   "kept": -0.24072931276296994,
+   "undone": true
+  },
+  {
+   "symbol": "NVDAUSDT",
+   "pre": 153.31,
+   "after": 150.74,
+   "kept": 2.2301832213903947,
+   "undone": false
+  },
+  {
+   "symbol": "SKHYUSDT",
+   "pre": 133,
+   "after": 132.08,
+   "kept": 1.5560086964398885,
+   "undone": false
+  },
+  {
+   "symbol": "MUUSDT",
+   "pre": 715.02,
+   "after": 727.58,
+   "kept": -0.06922934771173495,
+   "undone": true
+  },
+  {
+   "symbol": "KORUUSDT",
+   "pre": 7.678,
+   "after": 7.722,
+   "kept": 0.5977696894602318,
+   "undone": false
+  },
+  {
+   "symbol": "MSTUUSDT",
+   "pre": 10.0418,
+   "after": 10.1141,
+   "kept": 0.6154495505085026,
+   "undone": false
+  },
+  {
+   "symbol": "CRCLUSDT",
+   "pre": 48.41,
+   "after": 49.71,
+   "kept": -2.8002183728273353,
+   "undone": true
+  },
+  {
+   "symbol": "MSTRUSDT",
+   "pre": 83.6,
+   "after": 83.96,
+   "kept": 0.23744019138756733,
+   "undone": true
+  },
+  {
+   "symbol": "CSOPSK2LHKDUSDT",
+   "pre": 17.207,
+   "after": 17.224,
+   "kept": 0.8251089373241186,
+   "undone": false
+  }
+ ]
 }

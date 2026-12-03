@@ -284,5 +284,189 @@
    "nightsBehindIt": 292
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-03T17:13:40.733Z",
+  "judged": 25,
+  "unsettleable": 0,
+  "undone": 5,
+  "itSaid": 0.4289479347718577,
+  "itHappened": 0.2
+ },
+ "outcomes": [
+  {
+   "symbol": "RMRVLUSDT",
+   "pre": 144.6213,
+   "after": 149.27,
+   "kept": 0.2517574452102743,
+   "undone": true
+  },
+  {
+   "symbol": "RBEUSDT",
+   "pre": 219,
+   "after": 219.4992,
+   "kept": 0.9607202485780056,
+   "undone": false
+  },
+  {
+   "symbol": "RSOXLUSDT",
+   "pre": 42.65,
+   "after": 41.2799,
+   "kept": 1.5187431321181146,
+   "undone": false
+  },
+  {
+   "symbol": "RDELLUSDT",
+   "pre": 341.11,
+   "after": 348.665,
+   "kept": 0.323449191040863,
+   "undone": true
+  },
+  {
+   "symbol": "RSOXXUSDT",
+   "pre": 141.65,
+   "after": 140.2213,
+   "kept": 1.4822398219772848,
+   "undone": false
+  },
+  {
+   "symbol": "RWMTUSDT",
+   "pre": 127.16,
+   "after": 128.3,
+   "kept": 2.020418595245607,
+   "undone": false
+  },
+  {
+   "symbol": "RJNJUSDT",
+   "pre": 266.5,
+   "after": 270.44,
+   "kept": 2.6682386237160833,
+   "undone": false
+  },
+  {
+   "symbol": "RSMHUSDT",
+   "pre": 457.87,
+   "after": 452.88,
+   "kept": 1.6150002351778412,
+   "undone": false
+  },
+  {
+   "symbol": "RINTCUSDT",
+   "pre": 60.88,
+   "after": 59.0746,
+   "kept": 2.25891819523699,
+   "undone": false
+  },
+  {
+   "symbol": "RAVGOUSDT",
+   "pre": 340.34,
+   "after": 336.67,
+   "kept": 1.6149385731325503,
+   "undone": false
+  },
+  {
+   "symbol": "RSOXSUSDT",
+   "pre": 44.2099,
+   "after": 45.46,
+   "kept": 1.4806795842004679,
+   "undone": false
+  },
+  {
+   "symbol": "RTQQQUSDT",
+   "pre": 52.0705,
+   "after": 51.6495,
+   "kept": 1.363011425676303,
+   "undone": false
+  },
+  {
+   "symbol": "RADIUSDT",
+   "pre": 363.61,
+   "after": 357.83,
+   "kept": 2.047442903896248,
+   "undone": false
+  },
+  {
+   "symbol": "RGOOGLUSDT",
+   "pre": 298.71,
+   "after": 291.955,
+   "kept": 3.0489250748005046,
+   "undone": false
+  },
+  {
+   "symbol": "RQQQUSDT",
+   "pre": 665.43,
+   "after": 663.59,
+   "kept": 1.3730861877815412,
+   "undone": false
+  },
+  {
+   "symbol": "RSNDKUSDT",
+   "pre": 88.97,
+   "after": 86.7905,
+   "kept": 1.7546426588356612,
+   "undone": false
+  },
+  {
+   "symbol": "RGOOGUSDT",
+   "pre": 295.08,
+   "after": 288.73,
+   "kept": 3.1957400214085774,
+   "undone": false
+  },
+  {
+   "symbol": "RLLYUSDT",
+   "pre": 1393.9297,
+   "after": 1419,
+   "kept": 3.4395845204032307,
+   "undone": false
+  },
+  {
+   "symbol": "RTSLAUSDT",
+   "pre": 420,
+   "after": 423.3,
+   "kept": 0.15709764918625158,
+   "undone": true
+  },
+  {
+   "symbol": "RTSMUSDT",
+   "pre": 372.89,
+   "after": 368.3034,
+   "kept": 2.043300819803771,
+   "undone": false
+  },
+  {
+   "symbol": "RNVDAUSDT",
+   "pre": 153.02,
+   "after": 150.51,
+   "kept": 2.1909402327709158,
+   "undone": false
+  },
+  {
+   "symbol": "RCSCOUSDT",
+   "pre": 101.856,
+   "after": 101.23,
+   "kept": 1.893794039764805,
+   "undone": false
+  },
+  {
+   "symbol": "RMETAUSDT",
+   "pre": 651.8,
+   "after": 639.5,
+   "kept": 4.3342572145735305,
+   "undone": false
+  },
+  {
+   "symbol": "RMUUSDT",
+   "pre": 714.0097,
+   "after": 726.705,
+   "kept": -0.3168300980579355,
+   "undone": true
+  },
+  {
+   "symbol": "RPLTRUSDT",
+   "pre": 180.6,
+   "after": 181.92,
+   "kept": 0.19356211003970247,
+   "undone": true
+  }
+ ]
 }
