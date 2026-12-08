@@ -1,0 +1,57 @@
+{
+ "market": "perp",
+ "session": "2026-12-08",
+ "reopens": "2026-12-09",
+ "lockedAt": "2026-12-08T22:05:23.991Z",
+ "lockedAtNewYork": "2026-12-08 17:05 ET",
+ "minutesBeforeBell": 985,
+ "namesAsked": 40,
+ "namesAnswered": 36,
+ "calls": [
+  {
+   "symbol": "SPCXUSDT",
+   "display": "SPCX",
+   "moveAtLock": -0.005334518781951536,
+   "normalDay": 0.04900657713253061,
+   "ratio": 0.10885311919510654,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MUUSDT",
+   "display": "MU",
+   "moveAtLock": 0.005504090471607267,
+   "normalDay": 0.058329386012762816,
+   "ratio": 0.094362221992238,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MUUUSDT",
+   "display": "MUU",
+   "moveAtLock": 0.011369740376007222,
+   "normalDay": 0.12163624000659362,
+   "ratio": 0.09347329690058566,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "display": "SOXL",
+   "moveAtLock": 0.005511328842621153,
+   "normalDay": 0.10743011966016142,
+   "ratio": 0.051301523818975445,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  }
+ ],
+ "settled": null
+}
