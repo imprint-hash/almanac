@@ -1,0 +1,123 @@
+{
+ "market": "rtoken",
+ "session": "2026-12-07",
+ "reopens": "2026-12-08",
+ "lockedAt": "2026-12-08T00:01:22.967Z",
+ "lockedAtNewYork": "2026-12-07 19:01 ET",
+ "minutesBeforeBell": 869,
+ "namesAsked": 40,
+ "namesAnswered": 37,
+ "calls": [
+  {
+   "symbol": "RANTUSDT",
+   "display": "rANT",
+   "moveAtLock": -0.024143566556663294,
+   "normalDay": 0.10171286794141937,
+   "ratio": 0.23736983378119442,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RMUUSDT",
+   "display": "rMU",
+   "moveAtLock": -0.013260011530444848,
+   "normalDay": 0.06819534571792403,
+   "ratio": 0.19444159115040122,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RGEVUSDT",
+   "display": "rGEV",
+   "moveAtLock": -0.007353941562965292,
+   "normalDay": 0.04057334905637647,
+   "ratio": 0.18125054337385427,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RSOXLUSDT",
+   "display": "rSOXL",
+   "moveAtLock": -0.019548984468339272,
+   "normalDay": 0.10835261929229166,
+   "ratio": 0.18042004518233193,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RINTCUSDT",
+   "display": "rINTC",
+   "moveAtLock": -0.007311990226725531,
+   "normalDay": 0.0507791196361792,
+   "ratio": 0.14399600227641346,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RAMDUSDT",
+   "display": "rAMD",
+   "moveAtLock": -0.008560664380525893,
+   "normalDay": 0.06175162644666253,
+   "ratio": 0.13863058955896648,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RTQQQUSDT",
+   "display": "rTQQQ",
+   "moveAtLock": -0.007230965546575997,
+   "normalDay": 0.05560791447147415,
+   "ratio": 0.1300348271519039,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RSOXXUSDT",
+   "display": "rSOXX",
+   "moveAtLock": -0.005151492198151871,
+   "normalDay": 0.04090491059518127,
+   "ratio": 0.1259382338989572,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RAPPUSDT",
+   "display": "rAPP",
+   "moveAtLock": -0.005575732774054956,
+   "normalDay": 0.05831659204565529,
+   "ratio": 0.09561143027167618,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RMRVLUSDT",
+   "display": "rMRVL",
+   "moveAtLock": -0.005879939833173699,
+   "normalDay": 0.07044348309456566,
+   "ratio": 0.08347031655547574,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  }
+ ],
+ "settled": null
+}

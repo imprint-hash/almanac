@@ -1,0 +1,233 @@
+{
+ "market": "perp",
+ "session": "2026-12-07",
+ "reopens": "2026-12-08",
+ "lockedAt": "2026-12-08T00:01:26.757Z",
+ "lockedAtNewYork": "2026-12-07 19:01 ET",
+ "minutesBeforeBell": 869,
+ "namesAsked": 40,
+ "namesAnswered": 34,
+ "calls": [
+  {
+   "symbol": "OPENAIUSDT",
+   "display": "OPENAI",
+   "moveAtLock": 0.015886734987858735,
+   "normalDay": 0.02792505705719931,
+   "ratio": 0.5689060887258959,
+   "band": "0.5-0.8",
+   "said": 0.23670212765957444,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 376
+  },
+  {
+   "symbol": "CSOPSK2LHKDUSDT",
+   "display": "CSOPSK2LHKD",
+   "moveAtLock": -0.018457169900615217,
+   "normalDay": 0.07674347762117475,
+   "ratio": 0.24050473698526514,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "ANTUSDT",
+   "display": "ANT",
+   "moveAtLock": -0.02361584885856733,
+   "normalDay": 0.10121498704004475,
+   "ratio": 0.23332363663914657,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MUUSDT",
+   "display": "MU",
+   "moveAtLock": -0.013290410230662453,
+   "normalDay": 0.06757499891804133,
+   "ratio": 0.19667644015476482,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SKHYNIXUSDT",
+   "display": "SKHYNIX",
+   "moveAtLock": -0.008636617069891103,
+   "normalDay": 0.04758182969525034,
+   "ratio": 0.18151082304330168,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "display": "SOXL",
+   "moveAtLock": -0.019695613249776086,
+   "normalDay": 0.10923010489793389,
+   "ratio": 0.18031304893627942,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "DRAMUSDT",
+   "display": "DRAM",
+   "moveAtLock": -0.008345978755690398,
+   "normalDay": 0.04670699295735771,
+   "ratio": 0.1786879913958508,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SAMSUNGUSDT",
+   "display": "SAMSUNG",
+   "moveAtLock": -0.005481428056256901,
+   "normalDay": 0.03432589457324517,
+   "ratio": 0.1596878427905364,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "KORUUSDT",
+   "display": "KORU",
+   "moveAtLock": -0.011694238448374195,
+   "normalDay": 0.0734835962381711,
+   "ratio": 0.15914080212502738,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "display": "SOXS",
+   "moveAtLock": 0.020173959690397817,
+   "normalDay": 0.14730521617920384,
+   "ratio": 0.13695346447104242,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "INTCUSDT",
+   "display": "INTC",
+   "moveAtLock": -0.006822262118491966,
+   "normalDay": 0.05120849469483431,
+   "ratio": 0.13322520334072946,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "display": "SQQQ",
+   "moveAtLock": 0.007246376811594124,
+   "normalDay": 0.055061616686446185,
+   "ratio": 0.13160486828527634,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "AMDUSDT",
+   "display": "AMD",
+   "moveAtLock": -0.007810132189401587,
+   "normalDay": 0.06072793219997426,
+   "ratio": 0.12860856456767183,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "COINUSDT",
+   "display": "COIN",
+   "moveAtLock": -0.005892512445392791,
+   "normalDay": 0.0544535890362052,
+   "ratio": 0.10821164499322472,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MRVLUSDT",
+   "display": "MRVL",
+   "moveAtLock": -0.007305250221888395,
+   "normalDay": 0.06818600582483259,
+   "ratio": 0.10713708969337964,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "display": "SNXX",
+   "moveAtLock": -0.01792635658914725,
+   "normalDay": 0.18864489663158895,
+   "ratio": 0.09502698938183439,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SNDKUSDT",
+   "display": "SNDK",
+   "moveAtLock": -0.008084163898117431,
+   "normalDay": 0.09688390308282178,
+   "ratio": 0.08344176525595419,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MSTRUSDT",
+   "display": "MSTR",
+   "moveAtLock": -0.005847953216374417,
+   "normalDay": 0.0745564560883781,
+   "ratio": 0.07843657710128203,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MSTUUSDT",
+   "display": "MSTU",
+   "moveAtLock": -0.00992331980153359,
+   "normalDay": 0.14879935371465763,
+   "ratio": 0.06668926681336844,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "CRWVUSDT",
+   "display": "CRWV",
+   "moveAtLock": -0.005528527200353826,
+   "normalDay": 0.09544202330612879,
+   "ratio": 0.05792550292674707,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  }
+ ],
+ "settled": null
+}
