@@ -119,5 +119,84 @@
    "nightsBehindIt": 292
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-09T01:16:32.210Z",
+  "judged": 10,
+  "unsettleable": 0,
+  "undone": 1,
+  "itSaid": 0.5068493150684931,
+  "itHappened": 0.1
+ },
+ "outcomes": [
+  {
+   "symbol": "RANTUSDT",
+   "pre": 114.55,
+   "after": 112.7,
+   "kept": 1.6689215834707793,
+   "undone": false
+  },
+  {
+   "symbol": "RMUUSDT",
+   "pre": 682.365,
+   "after": 662.94,
+   "kept": 3.1468434823632534,
+   "undone": false
+  },
+  {
+   "symbol": "RGEVUSDT",
+   "pre": 737.18,
+   "after": 719.09,
+   "kept": 4.336912726301977,
+   "undone": false
+  },
+  {
+   "symbol": "RSOXLUSDT",
+   "pre": 34.3116,
+   "after": 32.4349,
+   "kept": 3.7978838543744438,
+   "undone": false
+  },
+  {
+   "symbol": "RINTCUSDT",
+   "pre": 56.1,
+   "after": 54.5,
+   "kept": 4.9005111090672955,
+   "undone": false
+  },
+  {
+   "symbol": "RAMDUSDT",
+   "pre": 433.26,
+   "after": 416.94,
+   "kept": 5.400115616858476,
+   "undone": false
+  },
+  {
+   "symbol": "RTQQQUSDT",
+   "pre": 47.47,
+   "after": 47.2101,
+   "kept": 1.7571653923840422,
+   "undone": false
+  },
+  {
+   "symbol": "RSOXXUSDT",
+   "pre": 133.18,
+   "after": 130.68,
+   "kept": 4.643912599180225,
+   "undone": false
+  },
+  {
+   "symbol": "RAPPUSDT",
+   "pre": 395.88,
+   "after": 403.0201,
+   "kept": -2.2347355490914196,
+   "undone": true
+  },
+  {
+   "symbol": "RMRVLUSDT",
+   "pre": 148.67,
+   "after": 145.18,
+   "kept": 4.992355474353266,
+   "undone": false
+  }
+ ]
 }
