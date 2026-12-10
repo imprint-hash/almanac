@@ -1,0 +1,233 @@
+{
+ "market": "perp",
+ "session": "2026-12-09",
+ "reopens": "2026-12-10",
+ "lockedAt": "2026-12-10T01:06:36.052Z",
+ "lockedAtNewYork": "2026-12-09 20:06 ET",
+ "minutesBeforeBell": 803,
+ "namesAsked": 40,
+ "namesAnswered": 37,
+ "calls": [
+  {
+   "symbol": "AVGOUSDT",
+   "display": "AVGO",
+   "moveAtLock": 0.02263996473329554,
+   "normalDay": 0.03420891010366775,
+   "ratio": 0.6618148507124806,
+   "band": "0.5-0.8",
+   "said": 0.23670212765957444,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 376
+  },
+  {
+   "symbol": "OPENAIUSDT",
+   "display": "OPENAI",
+   "moveAtLock": 0.012462126817718027,
+   "normalDay": 0.023601098643074928,
+   "ratio": 0.5280316398056616,
+   "band": "0.5-0.8",
+   "said": 0.23670212765957444,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 376
+  },
+  {
+   "symbol": "XAGUSDT",
+   "display": "XAG",
+   "moveAtLock": -0.009127573763532152,
+   "normalDay": 0.020773601945531392,
+   "ratio": 0.43938329941358983,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "XAUUSDT",
+   "display": "XAU",
+   "moveAtLock": -0.005175311730445914,
+   "normalDay": 0.012111224773790487,
+   "ratio": 0.42731530684209906,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "AAPLUSDT",
+   "display": "AAPL",
+   "moveAtLock": -0.007616449256827825,
+   "normalDay": 0.017885581800040115,
+   "ratio": 0.42584296904508534,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "SKHYNIXUSDT",
+   "display": "SKHYNIX",
+   "moveAtLock": -0.01790887007429844,
+   "normalDay": 0.04221179555429985,
+   "ratio": 0.42426221957938426,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "PAXGUSDT",
+   "display": "PAXG",
+   "moveAtLock": -0.005039608170464818,
+   "normalDay": 0.01234367953307653,
+   "ratio": 0.40827438503733976,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "KORUUSDT",
+   "display": "KORU",
+   "moveAtLock": -0.026914853477549936,
+   "normalDay": 0.06885795682267168,
+   "ratio": 0.39087499425611977,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "EWYUSDT",
+   "display": "EWY",
+   "moveAtLock": -0.009354474888874123,
+   "normalDay": 0.024221002362024034,
+   "ratio": 0.3862133675995569,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "SAMSUNGUSDT",
+   "display": "SAMSUNG",
+   "moveAtLock": -0.008874713998474667,
+   "normalDay": 0.031026005159116084,
+   "ratio": 0.28604114364581973,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SKHYUSDT",
+   "display": "SKHY",
+   "moveAtLock": -0.01019261035749092,
+   "normalDay": 0.045464456312995616,
+   "ratio": 0.22418854604398847,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MUUUSDT",
+   "display": "MUU",
+   "moveAtLock": -0.02443734680234709,
+   "normalDay": 0.12163624000659362,
+   "ratio": 0.200905148013638,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "DRAMUSDT",
+   "display": "DRAM",
+   "moveAtLock": -0.007139457401237607,
+   "normalDay": 0.042777271803277124,
+   "ratio": 0.1668983808521108,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "TSLAUSDT",
+   "display": "TSLA",
+   "moveAtLock": 0.00548681164804394,
+   "normalDay": 0.03728779010292027,
+   "ratio": 0.14714767576462592,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "display": "SQQQ",
+   "moveAtLock": 0.006896551724137823,
+   "normalDay": 0.05308289981802856,
+   "ratio": 0.12992040276208772,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "TQQQUSDT",
+   "display": "TQQQ",
+   "moveAtLock": -0.006116207951070279,
+   "normalDay": 0.05130782188653327,
+   "ratio": 0.11920615076188991,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "display": "SOXS",
+   "moveAtLock": -0.010382343798570195,
+   "normalDay": 0.12274003030885519,
+   "ratio": 0.0845880824083612,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "display": "SOXL",
+   "moveAtLock": 0.009212730318257908,
+   "normalDay": 0.10923010489793389,
+   "ratio": 0.08434241024364492,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "NBISUSDT",
+   "display": "NBIS",
+   "moveAtLock": 0.005874738623917048,
+   "normalDay": 0.08749209758983106,
+   "ratio": 0.06714593415577055,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "display": "SNXX",
+   "moveAtLock": 0.005852937833844843,
+   "normalDay": 0.16019767265051307,
+   "ratio": 0.036535723253692955,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  }
+ ],
+ "settled": null
+}
