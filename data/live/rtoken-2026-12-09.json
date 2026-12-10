@@ -53,5 +53,42 @@
    "nightsBehindIt": 292
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-10T05:40:19.785Z",
+  "judged": 4,
+  "unsettleable": 0,
+  "undone": 2,
+  "itSaid": 0.5068493150684932,
+  "itHappened": 0.5
+ },
+ "outcomes": [
+  {
+   "symbol": "RSPCXUSDT",
+   "pre": 132.81,
+   "after": 138.685,
+   "kept": -7.563570953015676,
+   "undone": true
+  },
+  {
+   "symbol": "RMUUSDT",
+   "pre": 663.65,
+   "after": 731.96,
+   "kept": 19.232468921871487,
+   "undone": false
+  },
+  {
+   "symbol": "RPANWUSDT",
+   "pre": 458.46,
+   "after": 456.8859,
+   "kept": 0.34495056355158693,
+   "undone": true
+  },
+  {
+   "symbol": "RSOXLUSDT",
+   "pre": 32.06,
+   "after": 35.1899,
+   "kept": 18.82076520625681,
+   "undone": false
+  }
+ ]
 }
