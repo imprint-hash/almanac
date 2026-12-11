@@ -229,5 +229,154 @@
    "nightsBehindIt": 346
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-11T07:34:55.583Z",
+  "judged": 20,
+  "unsettleable": 0,
+  "undone": 5,
+  "itSaid": 0.4117374309307837,
+  "itHappened": 0.25
+ },
+ "outcomes": [
+  {
+   "symbol": "AVGOUSDT",
+   "pre": 323.6,
+   "after": 330.52,
+   "kept": 1.9445432211679745,
+   "undone": false
+  },
+  {
+   "symbol": "OPENAIUSDT",
+   "pre": 1310.08,
+   "after": 1314.47,
+   "kept": 1.2688899294317966,
+   "undone": false
+  },
+  {
+   "symbol": "XAGUSDT",
+   "pre": 45.44,
+   "after": 44.63,
+   "kept": 2.9529509908286826,
+   "undone": false
+  },
+  {
+   "symbol": "XAUUSDT",
+   "pre": 3788.61,
+   "after": 3751.69,
+   "kept": 2.8829781340702176,
+   "undone": false
+  },
+  {
+   "symbol": "AAPLUSDT",
+   "pre": 348.3,
+   "after": 348.58,
+   "kept": 0.8944515150346565,
+   "undone": false
+  },
+  {
+   "symbol": "SKHYNIXUSDT",
+   "pre": 958.05,
+   "after": 949.49,
+   "kept": 1.4989044799367486,
+   "undone": false
+  },
+  {
+   "symbol": "PAXGUSDT",
+   "pre": 3764.23,
+   "after": 3729.96,
+   "kept": 2.806513375577449,
+   "undone": false
+  },
+  {
+   "symbol": "KORUUSDT",
+   "pre": 7.582,
+   "after": 7.297,
+   "kept": 2.3965904244435334,
+   "undone": false
+  },
+  {
+   "symbol": "EWYUSDT",
+   "pre": 148.39,
+   "after": 146.62,
+   "kept": 2.275114598821669,
+   "undone": false
+  },
+  {
+   "symbol": "SAMSUNGUSDT",
+   "pre": 142.04,
+   "after": 140.59,
+   "kept": 2.1502784206913446,
+   "undone": false
+  },
+  {
+   "symbol": "SKHYUSDT",
+   "pre": 130.62,
+   "after": 129.82,
+   "kept": 1.6008898736343438,
+   "undone": false
+  },
+  {
+   "symbol": "MUUUSDT",
+   "pre": 12.69,
+   "after": 13.593,
+   "kept": -1.9118706302499988,
+   "undone": true
+  },
+  {
+   "symbol": "DRAMUSDT",
+   "pre": 41.2,
+   "after": 41.31,
+   "kept": 0.6260355987055088,
+   "undone": false
+  },
+  {
+   "symbol": "TSLAUSDT",
+   "pre": 349.73,
+   "after": 355.13,
+   "kept": 3.8141083836101783,
+   "undone": false
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "pre": 46.34,
+   "after": 46.52,
+   "kept": 1.5632283124730333,
+   "undone": false
+  },
+  {
+   "symbol": "TQQQUSDT",
+   "pre": 47.58,
+   "after": 47.38,
+   "kept": 1.687263556116007,
+   "undone": false
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "pre": 49.997,
+   "after": 50.795,
+   "kept": -0.5373173887439124,
+   "undone": true
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "pre": 34.49,
+   "after": 33.87,
+   "kept": -0.9512375128495989,
+   "undone": true
+  },
+  {
+   "symbol": "NBISUSDT",
+   "pre": 96.54,
+   "after": 94.29,
+   "kept": -2.967223562376957,
+   "undone": true
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "pre": 16.822,
+   "after": 16.266,
+   "kept": -4.647071045429338,
+   "undone": true
+  }
+ ]
 }
