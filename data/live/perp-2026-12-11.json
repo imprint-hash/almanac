@@ -339,5 +339,224 @@
    "nightsBehindIt": 346
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-12T07:38:58.255Z",
+  "judged": 30,
+  "unsettleable": 0,
+  "undone": 11,
+  "itSaid": 0.3072131293513103,
+  "itHappened": 0.36666666666666664
+ },
+ "outcomes": [
+  {
+   "symbol": "MINIMAXUSDT",
+   "pre": 31.621,
+   "after": 31.503,
+   "kept": 0.9752982173409015,
+   "undone": false
+  },
+  {
+   "symbol": "XAGUSDT",
+   "pre": 43.64,
+   "after": 42.99,
+   "kept": 1.6635692773901503,
+   "undone": false
+  },
+  {
+   "symbol": "OPENAIUSDT",
+   "pre": 1315.88,
+   "after": 1317.36,
+   "kept": 0.9555101465818974,
+   "undone": false
+  },
+  {
+   "symbol": "XAUTUSDT",
+   "pre": 3706.13,
+   "after": 3676.91,
+   "kept": 1.6627734670559948,
+   "undone": false
+  },
+  {
+   "symbol": "XAUUSDT",
+   "pre": 3729.83,
+   "after": 3699.15,
+   "kept": 1.6993840925324672,
+   "undone": false
+  },
+  {
+   "symbol": "PAXGUSDT",
+   "pre": 3702.66,
+   "after": 3673.15,
+   "kept": 1.6802582172814242,
+   "undone": false
+  },
+  {
+   "symbol": "KORUUSDT",
+   "pre": 6.503,
+   "after": 6.594,
+   "kept": 0.7853062966087719,
+   "undone": false
+  },
+  {
+   "symbol": "BZUSDT",
+   "pre": 83.44,
+   "after": 83.09,
+   "kept": 1.2448164362860545,
+   "undone": false
+  },
+  {
+   "symbol": "EWYUSDT",
+   "pre": 141.45,
+   "after": 142.15,
+   "kept": 0.7640714526457637,
+   "undone": false
+  },
+  {
+   "symbol": "SAMSUNGUSDT",
+   "pre": 135.41,
+   "after": 136.22,
+   "kept": 0.7771074506388597,
+   "undone": false
+  },
+  {
+   "symbol": "CLUSDT",
+   "pre": 76.812,
+   "after": 76.176,
+   "kept": 1.485703434019592,
+   "undone": false
+  },
+  {
+   "symbol": "AVGOUSDT",
+   "pre": 330.26,
+   "after": 338.21,
+   "kept": -0.44624056477300567,
+   "undone": true
+  },
+  {
+   "symbol": "DRAMUSDT",
+   "pre": 39.63,
+   "after": 40.11,
+   "kept": 0.3905652603033791,
+   "undone": true
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "pre": 31.49,
+   "after": 32.36,
+   "kept": 0.39493118382735415,
+   "undone": true
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "pre": 53.557,
+   "after": 51.907,
+   "kept": 0.34825666193669325,
+   "undone": true
+  },
+  {
+   "symbol": "GOOGLUSDT",
+   "pre": 266.53,
+   "after": 266.41,
+   "kept": 1.0492523502632232,
+   "undone": false
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "pre": 49.11,
+   "after": 48.13,
+   "kept": -0.14626396366959504,
+   "undone": true
+  },
+  {
+   "symbol": "INTCUSDT",
+   "pre": 53.76,
+   "after": 54.14,
+   "kept": 0.5331330834803039,
+   "undone": false
+  },
+  {
+   "symbol": "QQQUSDT",
+   "pre": 633.96,
+   "after": 638.13,
+   "kept": -0.23061410553219241,
+   "undone": true
+  },
+  {
+   "symbol": "MRVLUSDT",
+   "pre": 145.07,
+   "after": 146.49,
+   "kept": 0.4038509183129856,
+   "undone": true
+  },
+  {
+   "symbol": "COINUSDT",
+   "pre": 99.64,
+   "after": 99.38,
+   "kept": 1.1744640706543592,
+   "undone": false
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "pre": 15.021,
+   "after": 14.598,
+   "kept": 1.6912312711952016,
+   "undone": false
+  },
+  {
+   "symbol": "CRCLUSDT",
+   "pre": 45.78,
+   "after": 44.94,
+   "kept": 2.2361036157582355,
+   "undone": false
+  },
+  {
+   "symbol": "NVDAUSDT",
+   "pre": 125.45,
+   "after": 125.57,
+   "kept": 0.9045948869783147,
+   "undone": false
+  },
+  {
+   "symbol": "SNDKUSDT",
+   "pre": 86.68,
+   "after": 85.49,
+   "kept": 1.6792114241206164,
+   "undone": false
+  },
+  {
+   "symbol": "MSFTUSDT",
+   "pre": 436.96,
+   "after": 440.91,
+   "kept": -0.4821472768081385,
+   "undone": true
+  },
+  {
+   "symbol": "MSTRUSDT",
+   "pre": 63.97,
+   "after": 61.49,
+   "kept": 3.6564446765272316,
+   "undone": false
+  },
+  {
+   "symbol": "ANTUSDT",
+   "pre": 117.58,
+   "after": 119.54,
+   "kept": 0.014288144242218026,
+   "undone": true
+  },
+  {
+   "symbol": "MUUSDT",
+   "pre": 727.7,
+   "after": 747.19,
+   "kept": -1.627690835082666,
+   "undone": true
+  },
+  {
+   "symbol": "MUUUSDT",
+   "pre": 12.684,
+   "after": 13.359,
+   "kept": -1.5713607254991468,
+   "undone": true
+  }
+ ]
 }
