@@ -1,0 +1,178 @@
+{
+ "market": "perp",
+ "session": "2026-12-11",
+ "reopens": "2026-12-14",
+ "lockedAt": "2026-12-12T03:43:11.455Z",
+ "lockedAtNewYork": "2026-12-11 22:43 ET",
+ "minutesBeforeBell": 3527,
+ "namesAsked": 40,
+ "namesAnswered": 36,
+ "calls": [
+  {
+   "symbol": "MINIMAXUSDT",
+   "display": "MINIMAX",
+   "moveAtLock": 0.02011558478878644,
+   "normalDay": 0.032867721710561085,
+   "ratio": 0.6120164021689062,
+   "band": "0.5-0.8",
+   "said": 0.23670212765957444,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 376
+  },
+  {
+   "symbol": "NATGASUSDT",
+   "display": "NATGAS",
+   "moveAtLock": -0.015946651203247238,
+   "normalDay": 0.028743568405070495,
+   "ratio": 0.5547902396291957,
+   "band": "0.5-0.8",
+   "said": 0.23670212765957444,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 376
+  },
+  {
+   "symbol": "MSTRUSDT",
+   "display": "MSTR",
+   "moveAtLock": 0.022375781507074685,
+   "normalDay": 0.06073462630938049,
+   "ratio": 0.36841885538396296,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "OPENAIUSDT",
+   "display": "OPENAI",
+   "moveAtLock": 0.007983435119639448,
+   "normalDay": 0.025657477354140854,
+   "ratio": 0.3111543278182414,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "ZHIPUUSDT",
+   "display": "ZHIPU",
+   "moveAtLock": 0.011850501367365516,
+   "normalDay": 0.03890605526908417,
+   "ratio": 0.3045927243305557,
+   "band": "0.3-0.5",
+   "said": 0.35029940119760483,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 334
+  },
+  {
+   "symbol": "CRCLUSDT",
+   "display": "CRCL",
+   "moveAtLock": 0.015505617977528039,
+   "normalDay": 0.06044698992097246,
+   "ratio": 0.25651596544012967,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "COINUSDT",
+   "display": "COIN",
+   "moveAtLock": 0.012729124236252545,
+   "normalDay": 0.05840024154136822,
+   "ratio": 0.21796355460680383,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MUUSDT",
+   "display": "MU",
+   "moveAtLock": 0.0068380347567160845,
+   "normalDay": 0.05535134886333226,
+   "ratio": 0.12353871941946423,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "UVXYUSDT",
+   "display": "UVXY",
+   "moveAtLock": -0.01095952705775351,
+   "normalDay": 0.09315659672185302,
+   "ratio": 0.11764627995671062,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "display": "SQQQ",
+   "moveAtLock": -0.005073995771670082,
+   "normalDay": 0.05308289981802856,
+   "ratio": 0.09558625826893503,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "KORUUSDT",
+   "display": "KORU",
+   "moveAtLock": 0.006001500375093779,
+   "normalDay": 0.0662761660527844,
+   "ratio": 0.09055292019025357,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "display": "SOXL",
+   "moveAtLock": 0.007633587786259483,
+   "normalDay": 0.10923010489793389,
+   "ratio": 0.069885383643936,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "NBISUSDT",
+   "display": "NBIS",
+   "moveAtLock": 0.0063694267515922625,
+   "normalDay": 0.09775982481846632,
+   "ratio": 0.06515382738686241,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "display": "SOXS",
+   "moveAtLock": -0.007705233821058337,
+   "normalDay": 0.12274003030885519,
+   "ratio": 0.06277686099367401,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "display": "SNXX",
+   "moveAtLock": 0.006794863083508843,
+   "normalDay": 0.15806063333794956,
+   "ratio": 0.042988965310424516,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  }
+ ],
+ "settled": null
+}
