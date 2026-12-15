@@ -174,5 +174,119 @@
    "nightsBehindIt": 346
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-15T11:58:09.337Z",
+  "judged": 15,
+  "unsettleable": 0,
+  "undone": 1,
+  "itSaid": 0.42339280361917897,
+  "itHappened": 0.06666666666666667
+ },
+ "outcomes": [
+  {
+   "symbol": "MINIMAXUSDT",
+   "pre": 27.571,
+   "after": 27.719,
+   "kept": 1.2668557312059525,
+   "undone": false
+  },
+  {
+   "symbol": "NATGASUSDT",
+   "pre": 3.336,
+   "after": 3.339,
+   "kept": 0.9436069326357072,
+   "undone": false
+  },
+  {
+   "symbol": "MSTRUSDT",
+   "pre": 60.63,
+   "after": 62.24,
+   "kept": 2.186752335768548,
+   "undone": false
+  },
+  {
+   "symbol": "OPENAIUSDT",
+   "pre": 1336.68,
+   "after": 1327.23,
+   "kept": 0.11444700066877189,
+   "undone": true
+  },
+  {
+   "symbol": "ZHIPUUSDT",
+   "pre": 56.02,
+   "after": 56.47,
+   "kept": 1.6778485705654524,
+   "undone": false
+  },
+  {
+   "symbol": "CRCLUSDT",
+   "pre": 44.55,
+   "after": 45.05,
+   "kept": 1.7238243953219823,
+   "undone": false
+  },
+  {
+   "symbol": "COINUSDT",
+   "pre": 97.7,
+   "after": 97.59,
+   "kept": 0.9115496417604918,
+   "undone": false
+  },
+  {
+   "symbol": "MUUSDT",
+   "pre": 765.55,
+   "after": 791.48,
+   "kept": 5.953334443268719,
+   "undone": false
+  },
+  {
+   "symbol": "UVXYUSDT",
+   "pre": 21.737,
+   "after": 20.966,
+   "kept": 4.236405715477952,
+   "undone": false
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "pre": 47.31,
+   "after": 46.04,
+   "kept": 6.290548157542576,
+   "undone": false
+  },
+  {
+   "symbol": "KORUUSDT",
+   "pre": 6.556,
+   "after": 6.783,
+   "kept": 6.769352501525323,
+   "undone": false
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "pre": 33.84,
+   "after": 35.45,
+   "kept": 7.232565011820377,
+   "undone": false
+  },
+  {
+   "symbol": "NBISUSDT",
+   "pre": 83.9,
+   "after": 88.38,
+   "kept": 9.383313468414883,
+   "undone": false
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "pre": 49.147,
+   "after": 46.861,
+   "kept": 7.036613780023297,
+   "undone": false
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "pre": 14.99,
+   "after": 16.546,
+   "kept": 16.276619079386304,
+   "undone": false
+  }
+ ]
 }
