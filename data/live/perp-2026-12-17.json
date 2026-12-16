@@ -1,0 +1,12 @@
+{
+ "market": "perp",
+ "session": "2026-12-16",
+ "reopens": "2026-12-17",
+ "lockedAt": "2026-12-16T21:20:39.464Z",
+ "lockedAtNewYork": "2026-12-16 16:20 ET",
+ "minutesBeforeBell": 1029,
+ "namesAsked": 40,
+ "namesAnswered": 40,
+ "calls": [],
+ "settled": null
+}
