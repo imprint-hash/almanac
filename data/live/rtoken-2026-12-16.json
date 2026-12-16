@@ -1,0 +1,233 @@
+{
+ "market": "rtoken",
+ "session": "2026-12-15",
+ "reopens": "2026-12-16",
+ "lockedAt": "2026-12-16T04:52:22.887Z",
+ "lockedAtNewYork": "2026-12-15 23:52 ET",
+ "minutesBeforeBell": 578,
+ "namesAsked": 40,
+ "namesAnswered": 37,
+ "calls": [
+  {
+   "symbol": "RSMHUSDT",
+   "display": "rSMH",
+   "moveAtLock": 0.01754945476143793,
+   "normalDay": 0.035970075595487705,
+   "ratio": 0.4878904053134499,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RSOXXUSDT",
+   "display": "rSOXX",
+   "moveAtLock": 0.01826661484648266,
+   "normalDay": 0.038530447384957436,
+   "ratio": 0.47408260443957567,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RAMDUSDT",
+   "display": "rAMD",
+   "moveAtLock": 0.025257659645205176,
+   "normalDay": 0.05375570870450246,
+   "ratio": 0.4698600437778183,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RSOXLUSDT",
+   "display": "rSOXL",
+   "moveAtLock": 0.05240606460118655,
+   "normalDay": 0.11259893828507297,
+   "ratio": 0.46542236897924566,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RQQQUSDT",
+   "display": "rQQQ",
+   "moveAtLock": 0.008337584491774038,
+   "normalDay": 0.019328062128325003,
+   "ratio": 0.4313719832033976,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RTQQQUSDT",
+   "display": "rTQQQ",
+   "moveAtLock": 0.025069637883008318,
+   "normalDay": 0.059831886547511565,
+   "ratio": 0.4190012939521957,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RSOXSUSDT",
+   "display": "rSOXS",
+   "moveAtLock": -0.052637119113573355,
+   "normalDay": 0.12667859225505645,
+   "ratio": 0.4155170828516395,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RINTCUSDT",
+   "display": "rINTC",
+   "moveAtLock": 0.019077282460580183,
+   "normalDay": 0.0477400008984591,
+   "ratio": 0.3996079200156851,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RMRVLUSDT",
+   "display": "rMRVL",
+   "moveAtLock": 0.023084643693543107,
+   "normalDay": 0.05912722938309079,
+   "ratio": 0.3904232269023729,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RSPYMUSDT",
+   "display": "rSPYM",
+   "moveAtLock": 0.005073629501299302,
+   "normalDay": 0.013937829728286999,
+   "ratio": 0.36401861697322274,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RVOOUSDT",
+   "display": "rVOO",
+   "moveAtLock": 0.005019573178431721,
+   "normalDay": 0.013931193387696997,
+   "ratio": 0.36031178655983903,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RSPYUSDT",
+   "display": "rSPY",
+   "moveAtLock": 0.005008066294495186,
+   "normalDay": 0.01405023996732858,
+   "ratio": 0.3564399117837549,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RORCLUSDT",
+   "display": "rORCL",
+   "moveAtLock": 0.014464534075104334,
+   "normalDay": 0.0465719485955749,
+   "ratio": 0.31058468694777147,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RMUUSDT",
+   "display": "rMU",
+   "moveAtLock": 0.01707304060182462,
+   "normalDay": 0.05557770692903473,
+   "ratio": 0.30719224568988784,
+   "band": "0.3-0.5",
+   "said": 0.400593471810089,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 337
+  },
+  {
+   "symbol": "RANTUSDT",
+   "display": "rANT",
+   "moveAtLock": 0.021615384615384634,
+   "normalDay": 0.07477346010118222,
+   "ratio": 0.2890782984515502,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RSNDKUSDT",
+   "display": "rSNDK",
+   "moveAtLock": 0.020931470538434447,
+   "normalDay": 0.08025952791702698,
+   "ratio": 0.2607973293846631,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RAVGOUSDT",
+   "display": "rAVGO",
+   "moveAtLock": 0.00908469556302329,
+   "normalDay": 0.0361757180530321,
+   "ratio": 0.2511268898575974,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RMETAUSDT",
+   "display": "rMETA",
+   "moveAtLock": 0.006152660122483188,
+   "normalDay": 0.034393684378978016,
+   "ratio": 0.1788892418354515,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RTSLAUSDT",
+   "display": "rTSLA",
+   "moveAtLock": 0.006285526891123773,
+   "normalDay": 0.03760915896064526,
+   "ratio": 0.16712755788293576,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RNVDAUSDT",
+   "display": "rNVDA",
+   "moveAtLock": 0.005015045135406171,
+   "normalDay": 0.04042462816368339,
+   "ratio": 0.12405915312565766,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  }
+ ],
+ "settled": null
+}
