@@ -339,5 +339,224 @@
    "nightsBehindIt": 346
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-16T22:36:29.580Z",
+  "judged": 30,
+  "unsettleable": 0,
+  "undone": 15,
+  "itSaid": 0.3586089461978012,
+  "itHappened": 0.5
+ },
+ "outcomes": [
+  {
+   "symbol": "CSOPSK2LHKDUSDT",
+   "pre": 14.127,
+   "after": 14.032,
+   "kept": 0.9187915899785527,
+   "undone": false
+  },
+  {
+   "symbol": "EWYUSDT",
+   "pre": 121.17,
+   "after": 120.26,
+   "kept": 0.4834086347896098,
+   "undone": true
+  },
+  {
+   "symbol": "DRAMUSDT",
+   "pre": 40.41,
+   "after": 40.15,
+   "kept": 0.7410964695207478,
+   "undone": false
+  },
+  {
+   "symbol": "SKHYUSDT",
+   "pre": 124.27,
+   "after": 125.04,
+   "kept": 1.2021569957471328,
+   "undone": false
+  },
+  {
+   "symbol": "ZHIPUUSDT",
+   "pre": 57.22,
+   "after": 57.07,
+   "kept": 0.8613346039450531,
+   "undone": false
+  },
+  {
+   "symbol": "BZUSDT",
+   "pre": 84.09,
+   "after": 84.19,
+   "kept": 1.1263797446458814,
+   "undone": false
+  },
+  {
+   "symbol": "PAXGUSDT",
+   "pre": 3627.78,
+   "after": 3612.92,
+   "kept": 1.6751672015853365,
+   "undone": false
+  },
+  {
+   "symbol": "SAMSUNGUSDT",
+   "pre": 130.54,
+   "after": 129.52,
+   "kept": 0.43585995932979327,
+   "undone": true
+  },
+  {
+   "symbol": "XAUTUSDT",
+   "pre": 3629.82,
+   "after": 3614.89,
+   "kept": 1.7305918786570875,
+   "undone": false
+  },
+  {
+   "symbol": "QQQUSDT",
+   "pre": 636.19,
+   "after": 632.14,
+   "kept": 0.2808684252396694,
+   "undone": true
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "pre": 34.72,
+   "after": 33.95,
+   "kept": 0.5732952225398149,
+   "undone": false
+  },
+  {
+   "symbol": "AMDUSDT",
+   "pre": 445.9,
+   "after": 438.67,
+   "kept": 0.3392038507904218,
+   "undone": true
+  },
+  {
+   "symbol": "XAUUSDT",
+   "pre": 3649.08,
+   "after": 3633.65,
+   "kept": 1.7720054562897378,
+   "undone": false
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "pre": 46.315,
+   "after": 47.732,
+   "kept": 0.4248339992641573,
+   "undone": true
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "pre": 48.65,
+   "after": 49.63,
+   "kept": 0.17897423996286643,
+   "undone": true
+  },
+  {
+   "symbol": "INTCUSDT",
+   "pre": 54.16,
+   "after": 52.09,
+   "kept": -1.027634804854646,
+   "undone": true
+  },
+  {
+   "symbol": "MINIMAXUSDT",
+   "pre": 25.916,
+   "after": 25.708,
+   "kept": 0.46104089975324614,
+   "undone": true
+  },
+  {
+   "symbol": "MRVLUSDT",
+   "pre": 157.93,
+   "after": 153.93,
+   "kept": -0.10271109219716212,
+   "undone": true
+  },
+  {
+   "symbol": "SPYUSDT",
+   "pre": 692.76,
+   "after": 690.31,
+   "kept": 0.32004109837344474,
+   "undone": true
+  },
+  {
+   "symbol": "MUUSDT",
+   "pre": 789.12,
+   "after": 783.78,
+   "kept": 0.6131247301456679,
+   "undone": false
+  },
+  {
+   "symbol": "MUUUSDT",
+   "pre": 14.777,
+   "after": 14.601,
+   "kept": 0.6561351882939297,
+   "undone": false
+  },
+  {
+   "symbol": "ORCLUSDT",
+   "pre": 112.72,
+   "after": 109.9,
+   "kept": -0.7787286149191126,
+   "undone": true
+  },
+  {
+   "symbol": "ANTUSDT",
+   "pre": 132.91,
+   "after": 129.74,
+   "kept": -0.0843740940422919,
+   "undone": true
+  },
+  {
+   "symbol": "SNDKUSDT",
+   "pre": 86.99,
+   "after": 88.86,
+   "kept": 2.0339798417375454,
+   "undone": false
+  },
+  {
+   "symbol": "SNXXUSDT",
+   "pre": 15.002,
+   "after": 15.608,
+   "kept": 1.9773898252415247,
+   "undone": false
+  },
+  {
+   "symbol": "XAGUSDT",
+   "pre": 42.18,
+   "after": 41.76,
+   "kept": 2.9421311263416703,
+   "undone": false
+  },
+  {
+   "symbol": "NBISUSDT",
+   "pre": 89.77,
+   "after": 86.37,
+   "kept": -1.1865572944429759,
+   "undone": true
+  },
+  {
+   "symbol": "TSLAUSDT",
+   "pre": 372.23,
+   "after": 363.57,
+   "kept": -2.5534662708540012,
+   "undone": true
+  },
+  {
+   "symbol": "NVDAUSDT",
+   "pre": 121.7,
+   "after": 119.9,
+   "kept": -1.9541495480690454,
+   "undone": true
+  },
+  {
+   "symbol": "MSTUUSDT",
+   "pre": 4.0489,
+   "after": 3.5969,
+   "kept": 18.89223776370892,
+   "undone": false
+  }
+ ]
 }
