@@ -1,0 +1,12 @@
+{
+ "market": "rtoken",
+ "session": "2026-12-21",
+ "reopens": "2026-12-22",
+ "lockedAt": "2026-12-21T21:15:07.759Z",
+ "lockedAtNewYork": "2026-12-21 16:15 ET",
+ "minutesBeforeBell": 1035,
+ "namesAsked": 40,
+ "namesAnswered": 36,
+ "calls": [],
+ "settled": null
+}
