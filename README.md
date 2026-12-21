@@ -3,9 +3,8 @@
 **A stock token moved while New York was shut. Will the move still be there at 10:30? Almanac counts
 how often moves like it were undone, on Bitget's own data.**
 
-- **Live:** https://almanac-pearl.vercel.app
+- **Live demo:** taken down (run it locally, see below)
 - **Demo video (82 s):** https://x.com/imprint_0x/status/2108943147644428520
-- **For agents:** `claude mcp add --transport http almanac https://almanac-pearl.vercel.app/api/mcp`
 - Built for the [Bitget AI Base Camp Hackathon S2](https://bitget-ai.gitbook.io/bitgetai_hackathons2) ·
   Track 3, **AI Trading Desk** · sub-themes **Review & Self-Evolution** and **Personalized Research Workbench**.
   The version submitted there on 10 Oct is commit [`b8eb897`](https://github.com/imprint-hash/almanac/tree/b8eb897).
@@ -63,8 +62,8 @@ That last row is why, on this site, **code sets every number and the model only 
 
 Add `?at=` to any link, or use **Replay a moment** in the tab bar, and the page reads the market as it stood then, from Bitget's real candles of that time:
 
-- [3:00 AM New York, Wed 14 Oct](https://almanac-pearl.vercel.app/?at=2026-10-14T07:00:00Z): market shut, the night's moves in progress.
-- [3:00 PM, Fri 3 Jul](https://almanac-pearl.vercel.app/?at=2026-07-03T19:00:00Z): a market holiday.
+- 3:00 AM New York, Wed 14 Oct: market shut, the night's moves in progress.
+- 3:00 PM, Fri 3 Jul: a market holiday.
 
 A yellow banner says it is a replay and the New York clock freezes at that moment. It only looks back, up to 120 days; a future time is refused. Company news is left out (today's headlines were not known then), and the live record of calls locked before each bell is never touched.
 
@@ -76,7 +75,7 @@ Every change to Almanac goes through [TestSprite](https://www.testsprite.com) be
 
 They test what matters for a page that gives odds about money: every percentage between 0 and 100 and adding up, the AI's answer using only figures the desk gave it (they are listed under every answer), and the page at the moments that matter, through replay: 3 a.m., the bell, a weekend, a market holiday.
 
-Twenty-two runs took the suite from 35 to 46 of 46 passing, and caught 13 real bugs on the way: a move 0.77× a normal day described as "about half", a countdown frozen by a cached server time, a search that ignored names not on tonight's board. PRs #2, #4, #5, #6, #7, #8 and #10 all passed 46 of 46. Every run and every catch is in [TESTING.md](TESTING.md), including the five times the test was wrong rather than the app, and drawn as a web over the app at [almanac-pearl.vercel.app/tested.html](https://almanac-pearl.vercel.app/tested.html).
+Twenty-two runs took the suite from 35 to 46 of 46 passing, and caught 13 real bugs on the way: a move 0.77× a normal day described as "about half", a countdown frozen by a cached server time, a search that ignored names not on tonight's board. PRs #2, #4, #5, #6, #7, #8 and #10 all passed 46 of 46. Every run and every catch is in [TESTING.md](TESTING.md), including the five times the test was wrong rather than the app, and drawn as a web over the app at almanac-pearl.vercel.app/tested.html.
 
 **The API, tested on its own.** AI agents call Almanac directly, so a second TestSprite project ("Almanac API") checks the endpoints without a browser: 71 tests across the odds board, single readings, the plain-English answer, the MCP tool, and the live record, planned in [docs/testsprite-api-plan.md](docs/testsprite-api-plan.md). The first run passed 68 of 71 and caught `/api/reading` answering about a different token when asked about one Almanac does not carry, so an agent could be handed the wrong odds without knowing. [PR #7](https://github.com/imprint-hash/almanac/pull/7) made it a clear 404 that lists what is carried; later runs caught symbols-only input and blank spaces slipping through, fixed in PRs #8 and #9. The API suite now passes 71 of 71.
 
@@ -116,7 +115,6 @@ Agent Hub gives an agent Bitget's prices and trading tools. What it could not gi
 answer to *"will this night move hold?"* Almanac adds that answer as one more tool.
 
 ```bash
-claude mcp add --transport http almanac https://almanac-pearl.vercel.app/api/mcp
 # then ask your agent: "rNVDA is down 3.4% overnight, will it hold?"
 ```
 
