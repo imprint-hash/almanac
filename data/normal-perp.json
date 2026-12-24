@@ -1,282 +1,282 @@
 {
- "ANTUSDT": {
-  "normalDay": 0.0764950969813234,
-  "sessions": 17,
-  "turnover": 343617237.504,
-  "display": "ANT",
-  "asOf": "2026-12-23T17:32:26.175Z"
- },
  "SOXLUSDT": {
-  "normalDay": 0.12266984953146476,
-  "sessions": 17,
-  "turnover": 620182898.248,
+  "normalDay": 0.11714468145543407,
+  "sessions": 18,
+  "turnover": 368556295.9029,
   "display": "SOXL",
-  "asOf": "2026-12-23T17:32:26.531Z"
+  "asOf": "2026-12-24T17:26:11.523Z"
+ },
+ "ANTUSDT": {
+  "normalDay": 0.07986425404491976,
+  "sessions": 18,
+  "turnover": 252885977.2969,
+  "display": "ANT",
+  "asOf": "2026-12-24T17:26:11.791Z"
  },
  "XAUUSDT": {
   "normalDay": 0.012698058434088026,
-  "sessions": 17,
-  "turnover": 247805839.147,
+  "sessions": 18,
+  "turnover": 231220685.6663,
   "display": "XAU",
-  "asOf": "2026-12-23T17:32:28.533Z"
+  "asOf": "2026-12-24T17:26:13.147Z"
  },
  "KORUUSDT": {
-  "normalDay": 0.08173946832650256,
-  "sessions": 17,
-  "turnover": 126840792.33046,
+  "normalDay": 0.0737788469931194,
+  "sessions": 18,
+  "turnover": 121610320.22276,
   "display": "KORU",
-  "asOf": "2026-12-23T17:32:29.009Z"
+  "asOf": "2026-12-24T17:26:14.007Z"
  },
  "SOXSUSDT": {
-  "normalDay": 0.15639657622059439,
-  "sessions": 17,
-  "turnover": 100285049.20595,
+  "normalDay": 0.13883219495430765,
+  "sessions": 18,
+  "turnover": 86259190.01577,
   "display": "SOXS",
-  "asOf": "2026-12-23T17:32:31.151Z"
- },
- "SQQQUSDT": {
-  "normalDay": 0.07072489171106948,
-  "sessions": 17,
-  "turnover": 74747135.4711,
-  "display": "SQQQ",
-  "asOf": "2026-12-23T17:32:31.574Z"
- },
- "NVDAUSDT": {
-  "normalDay": 0.04653663306432876,
-  "sessions": 17,
-  "turnover": 72531281.2002,
-  "display": "NVDA",
-  "asOf": "2026-12-23T17:32:33.366Z"
+  "asOf": "2026-12-24T17:26:15.252Z"
  },
  "XAGUSDT": {
   "normalDay": 0.02334251527985285,
-  "sessions": 17,
-  "turnover": 68227924.4192,
+  "sessions": 18,
+  "turnover": 77610656.26587,
   "display": "XAG",
-  "asOf": "2026-12-23T17:32:33.974Z"
+  "asOf": "2026-12-24T17:26:15.791Z"
+ },
+ "NVDAUSDT": {
+  "normalDay": 0.05083524012624516,
+  "sessions": 18,
+  "turnover": 61103679.6939,
+  "display": "NVDA",
+  "asOf": "2026-12-24T17:26:16.897Z"
  },
  "SNDKUSDT": {
-  "normalDay": 0.06854461983431005,
-  "sessions": 17,
-  "turnover": 58203201.18085,
+  "normalDay": 0.06388481451356082,
+  "sessions": 18,
+  "turnover": 41021912.99999,
   "display": "SNDK",
-  "asOf": "2026-12-23T17:32:35.735Z"
+  "asOf": "2026-12-24T17:26:17.598Z"
  },
  "QQQUSDT": {
-  "normalDay": 0.021763405425989715,
-  "sessions": 17,
-  "turnover": 40054726.3288,
+  "normalDay": 0.021404707334445265,
+  "sessions": 18,
+  "turnover": 34517060.9159,
   "display": "QQQ",
-  "asOf": "2026-12-23T17:32:36.250Z"
+  "asOf": "2026-12-24T17:26:18.638Z"
  },
  "SKHYNIXUSDT": {
-  "normalDay": 0.04329695684240391,
-  "sessions": 17,
-  "turnover": 38928808.7804,
+  "normalDay": 0.037804673001676815,
+  "sessions": 18,
+  "turnover": 33785553.3376,
   "display": "SKHYNIX",
-  "asOf": "2026-12-23T17:32:38.278Z"
+  "asOf": "2026-12-24T17:26:19.801Z"
+ },
+ "SKHYUSDT": {
+  "normalDay": 0.04611081027394706,
+  "sessions": 18,
+  "turnover": 29428048.2005,
+  "display": "SKHY",
+  "asOf": "2026-12-24T17:26:20.673Z"
+ },
+ "CLUSDT": {
+  "normalDay": 0.014416025854230123,
+  "sessions": 18,
+  "turnover": 27439235.01392,
+  "display": "CL",
+  "asOf": "2026-12-24T17:26:21.504Z"
  },
  "MSTRUSDT": {
   "normalDay": 0.06298042785222602,
-  "sessions": 17,
-  "turnover": 37303961.8353,
+  "sessions": 18,
+  "turnover": 25978617.5903,
   "display": "MSTR",
-  "asOf": "2026-12-23T17:32:38.594Z"
- },
- "SKHYUSDT": {
-  "normalDay": 0.04916242765097596,
-  "sessions": 17,
-  "turnover": 32656466.4426,
-  "display": "SKHY",
-  "asOf": "2026-12-23T17:32:41.233Z"
- },
- "TQQQUSDT": {
-  "normalDay": 0.0635189052691327,
-  "sessions": 17,
-  "turnover": 35085705.6853,
-  "display": "TQQQ",
-  "asOf": "2026-12-23T17:32:41.248Z"
+  "asOf": "2026-12-24T17:26:22.912Z"
  },
  "MUUSDT": {
-  "normalDay": 0.05933560835402199,
-  "sessions": 17,
-  "turnover": 32167036.6873,
+  "normalDay": 0.05245295068046742,
+  "sessions": 18,
+  "turnover": 25258178.8814,
   "display": "MU",
-  "asOf": "2026-12-23T17:32:43.445Z"
+  "asOf": "2026-12-24T17:26:23.153Z"
  },
  "SPCXUSDT": {
   "normalDay": 0.04264054339933904,
-  "sessions": 17,
-  "turnover": 28913358.9142,
+  "sessions": 18,
+  "turnover": 22449560.5081,
   "display": "SPCX",
-  "asOf": "2026-12-23T17:32:43.612Z"
+  "asOf": "2026-12-24T17:26:24.841Z"
  },
- "SNXXUSDT": {
-  "normalDay": 0.13617821050844,
-  "sessions": 17,
-  "turnover": 16865279.84447464,
-  "display": "SNXX",
-  "asOf": "2026-12-23T17:32:46.082Z"
- },
- "CLUSDT": {
-  "normalDay": 0.01593962691873079,
-  "sessions": 17,
-  "turnover": 14259859.92696,
-  "display": "CL",
-  "asOf": "2026-12-23T17:32:46.139Z"
- },
- "CRCLUSDT": {
-  "normalDay": 0.06308846223693304,
-  "sessions": 17,
-  "turnover": 12430692.4245,
-  "display": "CRCL",
-  "asOf": "2026-12-23T17:32:48.618Z"
- },
- "OPENAIUSDT": {
-  "normalDay": 0.03370902753720126,
-  "sessions": 17,
-  "turnover": 14176441.46006,
-  "display": "OPENAI",
-  "asOf": "2026-12-23T17:32:48.920Z"
- },
- "BZUSDT": {
-  "normalDay": 0.014791440312075351,
-  "sessions": 17,
-  "turnover": 12380110.4238,
-  "display": "BZ",
-  "asOf": "2026-12-23T17:32:51.328Z"
- },
- "ZHIPUUSDT": {
-  "normalDay": 0.03655967362512651,
-  "sessions": 17,
-  "turnover": 11290827.7179,
-  "display": "ZHIPU",
-  "asOf": "2026-12-23T17:32:52.029Z"
- },
- "AMDUSDT": {
-  "normalDay": 0.055270533994747004,
-  "sessions": 17,
-  "turnover": 10978734.1127,
-  "display": "AMD",
-  "asOf": "2026-12-23T17:32:53.971Z"
- },
- "SAMSUNGUSDT": {
-  "normalDay": 0.03413782227138081,
-  "sessions": 17,
-  "turnover": 10627469.4571,
-  "display": "SAMSUNG",
-  "asOf": "2026-12-23T17:32:54.756Z"
- },
- "MINIMAXUSDT": {
-  "normalDay": 0.041158954452934014,
-  "sessions": 17,
-  "turnover": 9149978.4931,
-  "display": "MINIMAX",
-  "asOf": "2026-12-23T17:32:56.607Z"
+ "TQQQUSDT": {
+  "normalDay": 0.06264320776293181,
+  "sessions": 18,
+  "turnover": 21105548.4347,
+  "display": "TQQQ",
+  "asOf": "2026-12-24T17:26:25.050Z"
  },
  "XAUTUSDT": {
   "normalDay": 0.012278266432449352,
-  "sessions": 17,
-  "turnover": 8897836.0005,
+  "sessions": 18,
+  "turnover": 15493649.9766,
   "display": "XAUT",
-  "asOf": "2026-12-23T17:32:57.013Z"
+  "asOf": "2026-12-24T17:26:26.609Z"
+ },
+ "OPENAIUSDT": {
+  "normalDay": 0.035407870408804054,
+  "sessions": 18,
+  "turnover": 13678780.02597,
+  "display": "OPENAI",
+  "asOf": "2026-12-24T17:26:26.906Z"
+ },
+ "SAMSUNGUSDT": {
+  "normalDay": 0.03136309179578413,
+  "sessions": 18,
+  "turnover": 13506812.3393,
+  "display": "SAMSUNG",
+  "asOf": "2026-12-24T17:26:28.382Z"
+ },
+ "SNXXUSDT": {
+  "normalDay": 0.12443425804662739,
+  "sessions": 18,
+  "turnover": 12160814.19400635,
+  "display": "SNXX",
+  "asOf": "2026-12-24T17:26:29.324Z"
  },
  "SPYUSDT": {
-  "normalDay": 0.018379871562804333,
-  "sessions": 17,
-  "turnover": 8186305.2268,
+  "normalDay": 0.017020009539605113,
+  "sessions": 18,
+  "turnover": 11572985.5522,
   "display": "SPY",
-  "asOf": "2026-12-23T17:32:58.896Z"
+  "asOf": "2026-12-24T17:26:30.537Z"
  },
- "INTCUSDT": {
-  "normalDay": 0.0528660271741338,
-  "sessions": 17,
-  "turnover": 8076441.1855,
-  "display": "INTC",
-  "asOf": "2026-12-23T17:32:59.518Z"
+ "CRCLUSDT": {
+  "normalDay": 0.05850116538219437,
+  "sessions": 18,
+  "turnover": 10632263.2802,
+  "display": "CRCL",
+  "asOf": "2026-12-24T17:26:31.643Z"
+ },
+ "AMDUSDT": {
+  "normalDay": 0.05268479176696182,
+  "sessions": 18,
+  "turnover": 9272880.0291,
+  "display": "AMD",
+  "asOf": "2026-12-24T17:26:33.667Z"
  },
  "NBISUSDT": {
-  "normalDay": 0.08339957828089424,
-  "sessions": 17,
-  "turnover": 8029197.6658,
+  "normalDay": 0.08013046478313371,
+  "sessions": 18,
+  "turnover": 7940559.0722,
   "display": "NBIS",
-  "asOf": "2026-12-23T17:33:01.434Z"
+  "asOf": "2026-12-24T17:26:34.106Z"
+ },
+ "SQQQUSDT": {
+  "normalDay": 0.06865035270014119,
+  "sessions": 18,
+  "turnover": 7350530.827,
+  "display": "SQQQ",
+  "asOf": "2026-12-24T17:26:36.051Z"
+ },
+ "BZUSDT": {
+  "normalDay": 0.0131548016689115,
+  "sessions": 18,
+  "turnover": 7261033.15182,
+  "display": "BZ",
+  "asOf": "2026-12-24T17:26:36.227Z"
+ },
+ "COINUSDT": {
+  "normalDay": 0.05387400630973055,
+  "sessions": 18,
+  "turnover": 6389540.9482,
+  "display": "COIN",
+  "asOf": "2026-12-24T17:26:37.874Z"
  },
  "TSLAUSDT": {
-  "normalDay": 0.03696243868822942,
-  "sessions": 17,
-  "turnover": 7419266.2487,
+  "normalDay": 0.035520877481712086,
+  "sessions": 18,
+  "turnover": 6335869.6167,
   "display": "TSLA",
-  "asOf": "2026-12-23T17:33:01.989Z"
+  "asOf": "2026-12-24T17:26:38.016Z"
+ },
+ "INTCUSDT": {
+  "normalDay": 0.05190709159968995,
+  "sessions": 18,
+  "turnover": 5842328.2844,
+  "display": "INTC",
+  "asOf": "2026-12-24T17:26:39.667Z"
+ },
+ "ZHIPUUSDT": {
+  "normalDay": 0.03655967362512651,
+  "sessions": 18,
+  "turnover": 5367264.9726,
+  "display": "ZHIPU",
+  "asOf": "2026-12-24T17:26:39.858Z"
+ },
+ "GPROUSDT": {
+  "normalDay": 0.07195205369538976,
+  "sessions": 18,
+  "turnover": 5187170.212642,
+  "display": "GPRO",
+  "asOf": "2026-12-24T17:26:41.520Z"
+ },
+ "MINIMAXUSDT": {
+  "normalDay": 0.04226969635560316,
+  "sessions": 18,
+  "turnover": 5249226.3728,
+  "display": "MINIMAX",
+  "asOf": "2026-12-24T17:26:41.741Z"
  },
  "GOOGLUSDT": {
   "normalDay": 0.02846926285051654,
-  "sessions": 17,
-  "turnover": 7334148.532,
+  "sessions": 18,
+  "turnover": 4608250.0499,
   "display": "GOOGL",
-  "asOf": "2026-12-23T17:33:03.801Z"
- },
- "COINUSDT": {
-  "normalDay": 0.058005128999148614,
-  "sessions": 17,
-  "turnover": 6985143.2569,
-  "display": "COIN",
-  "asOf": "2026-12-23T17:33:04.727Z"
- },
- "MSTUUSDT": {
-  "normalDay": 0.1313083200047243,
-  "sessions": 17,
-  "turnover": 5759461.280901,
-  "display": "MSTU",
-  "asOf": "2026-12-23T17:33:06.464Z"
- },
- "DRAMUSDT": {
-  "normalDay": 0.043067485435969735,
-  "sessions": 17,
-  "turnover": 4927618.3455,
-  "display": "DRAM",
-  "asOf": "2026-12-23T17:33:07.394Z"
+  "asOf": "2026-12-24T17:26:43.411Z"
  },
  "AAPLUSDT": {
-  "normalDay": 0.016367202159384836,
-  "sessions": 17,
-  "turnover": 4713027.7771,
+  "normalDay": 0.016144941875975562,
+  "sessions": 18,
+  "turnover": 4300629.4318,
   "display": "AAPL",
-  "asOf": "2026-12-23T17:33:08.748Z"
- },
- "AVGOUSDT": {
-  "normalDay": 0.04119833139562432,
-  "sessions": 17,
-  "turnover": 4220171.8858,
-  "display": "AVGO",
-  "asOf": "2026-12-23T17:33:09.827Z"
+  "asOf": "2026-12-24T17:26:43.433Z"
  },
  "PAXGUSDT": {
   "normalDay": 0.012296675531224075,
-  "sessions": 17,
-  "turnover": 4097374.11066,
+  "sessions": 18,
+  "turnover": 4136555.1285,
   "display": "PAXG",
-  "asOf": "2026-12-23T17:33:11.042Z"
+  "asOf": "2026-12-24T17:26:45.195Z"
  },
- "MRVLUSDT": {
-  "normalDay": 0.05836731824584157,
-  "sessions": 17,
-  "turnover": 3993081.6286,
-  "display": "MRVL",
-  "asOf": "2026-12-23T17:33:12.377Z"
+ "MSTUUSDT": {
+  "normalDay": 0.1313083200047243,
+  "sessions": 18,
+  "turnover": 4222778.243164,
+  "display": "MSTU",
+  "asOf": "2026-12-24T17:26:45.769Z"
  },
  "EWYUSDT": {
-  "normalDay": 0.02755283499480115,
-  "sessions": 17,
-  "turnover": 3596539.493,
+  "normalDay": 0.024699394926291727,
+  "sessions": 18,
+  "turnover": 3816191.6207,
   "display": "EWY",
-  "asOf": "2026-12-23T17:33:13.353Z"
+  "asOf": "2026-12-24T17:26:47.366Z"
  },
- "METAUSDT": {
-  "normalDay": 0.03271821298730504,
-  "sessions": 17,
-  "turnover": 3213493.9341,
-  "display": "META",
-  "asOf": "2026-12-23T17:33:14.654Z"
+ "USARUSDT": {
+  "normalDay": 0.10437153849405996,
+  "sessions": 18,
+  "turnover": 3512088.2046,
+  "display": "USAR",
+  "asOf": "2026-12-24T17:26:47.643Z"
+ },
+ "DRAMUSDT": {
+  "normalDay": 0.0390889759994082,
+  "sessions": 18,
+  "turnover": 3372857.0825,
+  "display": "DRAM",
+  "asOf": "2026-12-24T17:26:49.556Z"
+ },
+ "MUUUSDT": {
+  "normalDay": 0.10096015108869268,
+  "sessions": 18,
+  "turnover": 3357555.06114,
+  "display": "MUU",
+  "asOf": "2026-12-24T17:26:49.962Z"
  }
 }
