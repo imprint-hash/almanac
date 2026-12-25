@@ -1,0 +1,189 @@
+{
+ "market": "perp",
+ "session": "2026-12-24",
+ "reopens": "2026-12-28",
+ "lockedAt": "2026-12-25T17:23:47.473Z",
+ "lockedAtNewYork": "2026-12-25 12:23 ET",
+ "minutesBeforeBell": 4146,
+ "namesAsked": 40,
+ "namesAnswered": 40,
+ "calls": [
+  {
+   "symbol": "COINUSDT",
+   "display": "COIN",
+   "moveAtLock": -0.02643302643302645,
+   "normalDay": 0.04882871517072259,
+   "ratio": 0.5413418383139341,
+   "band": "0.5-0.8",
+   "said": 0.23670212765957444,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 376
+  },
+  {
+   "symbol": "MINIMAXUSDT",
+   "display": "MINIMAX",
+   "moveAtLock": -0.02116806157981544,
+   "normalDay": 0.03960149031470996,
+   "ratio": 0.5345268930940351,
+   "band": "0.5-0.8",
+   "said": 0.23670212765957444,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 376
+  },
+  {
+   "symbol": "GOOGLUSDT",
+   "display": "GOOGL",
+   "moveAtLock": -0.007798071003488518,
+   "normalDay": 0.02815426197269067,
+   "ratio": 0.27697657324679875,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "NVDUSDT",
+   "display": "NVD",
+   "moveAtLock": 0.023419203747072667,
+   "normalDay": 0.09022158946046441,
+   "ratio": 0.25957427581493775,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "BMNRUSDT",
+   "display": "BMNR",
+   "moveAtLock": 0.014135852987128897,
+   "normalDay": 0.061884816026273146,
+   "ratio": 0.22842199257936766,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "USARUSDT",
+   "display": "USAR",
+   "moveAtLock": 0.02194357366771155,
+   "normalDay": 0.10494757536041949,
+   "ratio": 0.20909081122027973,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MSTUUSDT",
+   "display": "MSTU",
+   "moveAtLock": 0.0209560033646636,
+   "normalDay": 0.11986312695320145,
+   "ratio": 0.1748327771629512,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "MSTRUSDT",
+   "display": "MSTR",
+   "moveAtLock": 0.010312451900877354,
+   "normalDay": 0.05994992347950295,
+   "ratio": 0.17201776586759465,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "NVDAUSDT",
+   "display": "NVDA",
+   "moveAtLock": -0.007733238737140653,
+   "normalDay": 0.04528706016350449,
+   "ratio": 0.1707604492148652,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SKHYNIXUSDT",
+   "display": "SKHYNIX",
+   "moveAtLock": -0.005426090929860635,
+   "normalDay": 0.03578109644969424,
+   "ratio": 0.15164686016509712,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "NBISUSDT",
+   "display": "NBIS",
+   "moveAtLock": -0.00822871610929424,
+   "normalDay": 0.0700534149602969,
+   "ratio": 0.11746345433635039,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SQQQUSDT",
+   "display": "SQQQ",
+   "moveAtLock": 0.007042253521126656,
+   "normalDay": 0.06327435368213569,
+   "ratio": 0.1112971229465897,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "TQQQUSDT",
+   "display": "TQQQ",
+   "moveAtLock": -0.0060874377421139695,
+   "normalDay": 0.061810141398180383,
+   "ratio": 0.09848606724418812,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "KORUUSDT",
+   "display": "KORU",
+   "moveAtLock": -0.005875263633624541,
+   "normalDay": 0.0681851360190673,
+   "ratio": 0.08616634030005575,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXSUSDT",
+   "display": "SOXS",
+   "moveAtLock": 0.0067989121740522195,
+   "normalDay": 0.11745518199266824,
+   "ratio": 0.05788516146079123,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  },
+  {
+   "symbol": "SOXLUSDT",
+   "display": "SOXL",
+   "moveAtLock": -0.00626959247648908,
+   "normalDay": 0.11148690492399453,
+   "ratio": 0.056236133568900615,
+   "band": "under 0.3",
+   "said": 0.4826589595375722,
+   "baseline": 0.24894514767932485,
+   "nightsBehindIt": 346
+  }
+ ],
+ "settled": null
+}

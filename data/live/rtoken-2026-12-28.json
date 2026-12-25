@@ -1,0 +1,35 @@
+{
+ "market": "rtoken",
+ "session": "2026-12-24",
+ "reopens": "2026-12-28",
+ "lockedAt": "2026-12-25T17:23:42.492Z",
+ "lockedAtNewYork": "2026-12-25 12:23 ET",
+ "minutesBeforeBell": 4146,
+ "namesAsked": 40,
+ "namesAnswered": 33,
+ "calls": [
+  {
+   "symbol": "RSTXUSDT",
+   "display": "rSTX",
+   "moveAtLock": -0.005391014975041612,
+   "normalDay": 0.04602843319059037,
+   "ratio": 0.1171235821284419,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  },
+  {
+   "symbol": "RMPUSDT",
+   "display": "rMP",
+   "moveAtLock": 0.007974208675263767,
+   "normalDay": 0.06950373372703283,
+   "ratio": 0.11473065183205074,
+   "band": "under 0.3",
+   "said": 0.5068493150684932,
+   "baseline": 0.33872271624898953,
+   "nightsBehindIt": 292
+  }
+ ],
+ "settled": null
+}
