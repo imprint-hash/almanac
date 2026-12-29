@@ -31,5 +31,28 @@
    "nightsBehindIt": 292
   }
  ],
- "settled": null
+ "settled": {
+  "settledAt": "2026-12-29T00:09:19.695Z",
+  "judged": 2,
+  "unsettleable": 0,
+  "undone": 2,
+  "itSaid": 0.5068493150684932,
+  "itHappened": 1
+ },
+ "outcomes": [
+  {
+   "symbol": "RSTXUSDT",
+   "pre": 586.56,
+   "after": 596.05,
+   "kept": -2.001119100779261,
+   "undone": true
+  },
+  {
+   "symbol": "RMPUSDT",
+   "pre": 43.07,
+   "after": 42.1278,
+   "kept": -1.7433462904114525,
+   "undone": true
+  }
+ ]
 }
